@@ -1,0 +1,12 @@
+org\example\entity\Usuario.class
+org\example\repository\ProductoRepository.class
+org\example\service\ProductoService.class
+org\example\repository\CategoriaRepository.class
+org\example\controller\ProductoController.class
+org\example\repository\UsuarioRepository.class
+org\example\entity\Categoria.class
+org\example\controller\ProductoController$1.class
+org\example\service\UsuarioService.class
+org\example\App.class
+org\example\config\SecurityConfig.class
+org\example\entity\Producto.class
